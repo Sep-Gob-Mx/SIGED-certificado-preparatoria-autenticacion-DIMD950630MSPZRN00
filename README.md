@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-DIMD950630MSPZRN00
+DIMD950630MSPZRN00
